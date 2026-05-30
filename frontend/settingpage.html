@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>SETTINGS</h1>
+    <!--PROFILE SETTINGS-->
+
+    <section>
+        <h2>Profile Settings</h2>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name">
+            <br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+            <br><br>
+            <button type="submit">Save Changes</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Notification Settings</h2>
+        <label>
+            <input type="checkbox" name="email_notifications" checked>
+            Email Notifications
+        </label>
+        <br><br>
+        <label>
+            <input type="checkbox" name="sms_notifications">
+            SMS Notifications
+        </label>
+        <br><br>
+        <label>
+            <input type="checkbox" name="push_notifications">
+            Push Notifications
+        </label>
+    </section>
+
+    <section> 
+        <h2>THEME</h2>
+        <label>
+            <input type="radio" name="theme" checked>
+            Light Mode
+        </label>
+        <br><br>
+        <label>
+            <input type="radio" name="theme">
+            Dark Mode
+        </label>
+        <br><br>
+        <label>
+            <input type="radio" name="theme">
+            System Default
+            </label>
+
+            
+            <section>
+               <H2> LOCAL GOVERNMENT AREA </H2>
+              <label>
+                <select name="lga" id="lga">
+                <option value="Arochukwe">Arochukwe</option>
+                <option value="Umuahia North">Umuahia North</option>
+                <option value="Umuahia South">Umuahia South</option>
+                <option value="Aba North">Aba North</option>
+                <option value="Aba South">Aba South</option>
+                </select>
+               </label>
+            </section> 
+
+
+            <br><br>
+
+            
+            <section>
+                <h2>PRIVACY</h2>
+                <label>
+                    <input type="checkbox">
+                    make profile private
+                </LAbel> <br> <br>
+                    <label>
+                        <input type="checkbox" checked>
+                    show online status
+                    </label>
+                </section>
+                
+                    <section>
+                        <h2>ACTIONS</h2>
+                        <button type="submit">Save settings</button>
+                        <button type="reset">Reset to Defaults</button>
+                    </section>
+
+                <section>
+                    <h2>ACCOUNT MANAGEMENT</h2>
+                    <button type="button">Delete Account</button>
+                </section>
+
+                <a href="form.html">go to form</a>
+</body>
+</html>
